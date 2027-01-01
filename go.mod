@@ -1,6 +1,6 @@
 module github.com/c-grimshaw/gosniff
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/charmbracelet/bubbles v0.15.0
@@ -22,8 +22,8 @@ require (
 	github.com/muesli/reflow v0.3.0 // indirect
 	github.com/muesli/termenv v0.15.1 // indirect
 	github.com/rivo/uniseg v0.4.4 // indirect
-	golang.org/x/sync v0.2.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.8.0 // indirect
 	golang.org/x/term v0.8.0 // indirect
-	golang.org/x/text v0.9.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
